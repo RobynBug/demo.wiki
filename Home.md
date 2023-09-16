@@ -8,7 +8,7 @@ Text will be placed here.
 |Functional| Provides an overview of the system.|
 |Task-oriented| Provides instructions to complete a task.|
 
-![Photo of writing journal. ](journal.jpg)
+![Photo of writing journal. ](https://github.com/RobynBug/demo/blob/136c21b18f97ff03d026edb3504395f032ff54ab/journal.jpg)
 
 
 ## Heading 2
