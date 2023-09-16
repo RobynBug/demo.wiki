@@ -8,7 +8,7 @@ Text will be placed here.
 |Functional| Provides an overview of the system.|
 |Task-oriented| Provides instructions to complete a task.|
 
-
+![Photo of writing journal. ](journal.jpg)
 
 
 ## Heading 2
